@@ -1,0 +1,339 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f7f4;
+  color: #1f2933;
+}
+
+/* Contenedor principal de la estructura */
+.app-shell {
+  max-width: 1140px;
+  margin: 18px auto;
+  background: #ffffff;
+  border: 2px solid #b71c1c;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(27, 94, 32, 0.12);
+}
+
+/* 1. Sección de títulos */
+.seccion-titulos {
+  background: linear-gradient(135deg, #9e1b1b 0%, #1b5e20 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 22px 18px;
+  border-bottom: 3px solid #fbc02d;
+}
+
+.seccion-titulos h1 {
+  margin: 0;
+  font-size: 1.95rem;
+  letter-spacing: 0.4px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.subtitulo {
+  margin: 6px 0 0;
+  font-size: 0.98rem;
+  color: #fff8e1;
+}
+
+/* 2. Sección del menú (Navbar con Link) */
+.seccion-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background-color: #fff8e1;
+  border-bottom: 2px solid #b71c1c;
+}
+
+.seccion-menu a {
+  text-decoration: none;
+  border: 1.5px solid #2e7d32;
+  background-color: #ffffff;
+  color: #1b5e20;
+  padding: 8px 15px;
+  border-radius: 7px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.seccion-menu a:hover {
+  background-color: #e8f5e9;
+  transform: translateY(-1px);
+}
+
+.seccion-menu a.activo {
+  background-color: #c62828;
+  border-color: #c62828;
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgba(198, 40, 40, 0.28);
+}
+
+/* 3. Fila principal: Sección de Contenido + Sección de redes sociales */
+.fila-principal {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  min-height: 430px;
+}
+
+.seccion-contenido {
+  padding: 24px;
+  border-right: 2px solid #b71c1c;
+  background-color: #ffffff;
+}
+
+.seccion-contenido h2 {
+  color: #9e1b1b;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Barra lateral de redes sociales */
+.seccion-redes {
+  padding: 20px;
+  background-color: #fdf3f3;
+}
+
+.seccion-redes h3 {
+  margin-top: 0;
+  color: #cf8787;
+  border-bottom: 2px solid #e6b8b8;
+  padding-bottom: 8px;
+  font-size: 1.15rem;
+}
+
+.seccion-redes p {
+  font-size: 0.92rem;
+  color: #374151;
+}
+
+.seccion-redes ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.seccion-redes a {
+  display: block;
+  text-decoration: none;
+  color: #1b5e20;
+  font-weight: 600;
+  background: #ffffff;
+  padding: 9px 12px;
+  border-radius: 7px;
+  border: 1px solid #cfe0d1;
+  transition: all 0.2s ease;
+}
+
+.seccion-redes a:hover {
+  background: #e8f5e9;
+  border-color: #2e7d32;
+}
+
+/* Página 1: Tarjetas navideñas propias  */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.navidad-card {
+  border: 1px solid #d7e4d8;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.navidad-card:hover {
+  transform: translateY(-3px);
+}
+
+.navidad-card__img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.navidad-card__body {
+  padding: 14px;
+}
+
+.navidad-card__body h3 {
+  margin: 8px 0 6px;
+  font-size: 1.1rem;
+  color: #9e1b1b;
+}
+
+.navidad-card__body p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.48;
+  color: #374151;
+}
+
+.navidad-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background-color: #e8f5e9;
+  color: #1b5e20;
+  border: 1px solid #a5d6a7;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+/* Página 2: Carrusel Bootstrap  */
+.carrusel-img {
+  height: 325px;
+  object-fit: cover;
+}
+
+/* Página 3: Grilla de 6 imágenes */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.galeria-item {
+  margin: 0;
+  border: 1px solid #d7e4d8;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #f9fbf9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.galeria-item img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+.galeria-item figcaption {
+  padding: 8px;
+  font-size: 0.86rem;
+  text-align: center;
+  font-weight: 600;
+  color: #1b5e20;
+}
+
+/* Página 4: Componente con estados */
+.estado-box {
+  background: #f8fbf8;
+  border: 1.5px solid #c8e6c9;
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 12px;
+}
+
+.botones-grupo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 18px;
+}
+
+.botones-grupo button,
+.deseos-form button {
+  background: #1b5e20;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.botones-grupo button:hover,
+.deseos-form button:hover {
+  background: #c62828;
+}
+
+.deseos-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.deseos-form input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #b0bec5;
+  border-radius: 7px;
+}
+
+.lista-deseos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.lista-deseos li {
+  background: #ffffff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #9928c6;
+  font-size: 0.93rem;
+}
+
+/* Página 5: Tradiciones  */
+.tradiciones-lista {
+  line-height: 1.75;
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.tradiciones-lista li {
+  margin-bottom: 8px;
+}
+
+/* 4. Sección de Footer con nombre completo */
+.seccion-footer {
+  background: linear-gradient(135deg, #346937 0%, #1d8d25 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 13px 16px;
+  border-top: 3px solid #f5b513;
+  font-weight: 600;
+}
+
+.seccion-footer p {
+  margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  .fila-principal {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion-contenido {
+    border-right: none;
+    border-bottom: 2px solid #b71c1c;
+  }
+
+  .galeria-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
